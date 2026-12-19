@@ -1,6 +1,6 @@
 module github.com/JamesClonk/iRdiscordbot
 
-go 1.19
+go 1.26.12
 
 require (
 	github.com/bwmarrin/discordgo v0.23.2
